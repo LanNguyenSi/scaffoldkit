@@ -6,7 +6,9 @@ AI-aided project scaffolding from declarative blueprints.
 
 ## Overview
 
-ScaffoldKit generates complete project skeletons (source layout, docs, ways-of-working, ADRs, page templates, AI context files) from a folder of YAML blueprints plus Jinja2 templates. Each invocation resolves the blueprint, prunes inactive variables and validates the rest, then creates directories, renders templates and copies static files into the target directory; see [docs/architecture.md](docs/architecture.md) for the full pipeline and module map. It is the scaffolding engine behind [project-forge](https://github.com/LanNguyenSi/project-forge) and consumes the `scaffoldkit-input.json` export from [agent-planforge](https://github.com/LanNguyenSi/agent-planforge), so blueprints written here flow straight into both downstream tools.
+Every new project starts with the same chores: lay out the source tree, write the docs and ADR stubs, add the ways-of-working notes, and give coding agents some context to work from. Done by hand or by copying an old project, the result drifts from project to project. ScaffoldKit is for teams, and for tools that start projects for them, who want those skeletons to come from one reviewed source instead.
+
+You pick a blueprint (a folder with a `blueprint.yaml` and Jinja2 templates) and answer its questions, interactively or with `--var` flags. ScaffoldKit resolves the blueprint, prunes inactive variables and validates the rest, then creates directories, renders templates and copies static files into the target directory. See [docs/architecture.md](docs/architecture.md) for the full pipeline and module map. It is the scaffolding engine behind [project-forge](https://github.com/LanNguyenSi/project-forge) and consumes the `scaffoldkit-input.json` export from [agent-planforge](https://github.com/LanNguyenSi/agent-planforge), so blueprints written here flow straight into both downstream tools.
 
 ## Key features
 

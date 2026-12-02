@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- README overview now opens with the problem ScaffoldKit solves and who it is for; the architecture doc section "Watch and incremental?" is renamed "One-shot generation" and states that existing files are skipped without `--overwrite`.
+
 ## [0.4.3] - 2026-10-25
 
 ### Changed

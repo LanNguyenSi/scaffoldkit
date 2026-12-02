@@ -103,9 +103,9 @@ Every rendered directory and file target in steps 7-9 goes through the path-cont
 
 With `--dry-run`, steps 7-9 compute and print paths without creating directories or writing files (templates are still rendered), and step 10 is skipped.
 
-## Watch and incremental?
+## One-shot generation
 
-There isn't one. Generation is a one-shot operation. There is no daemon, no incremental rebuild, and no shared state between runs. Re-running into the same target directory requires `--overwrite`.
+There is no watch mode. Generation is a one-shot operation: no daemon, no incremental rebuild, and no shared state between runs. Re-running into a target directory that already has files skips those files unless you pass `--overwrite`.
 
 ## Path containment
 
